@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "Lenovo Offline Entertainment Hub",
+  "short_name": "Lenovo Hub",
+  "description": "Private offline entertainment hub with 350 playable games, sandboxed code studio, video library, music player, and local storage manager.",
+  "theme_color": "#0B0D10",
+  "background_color": "#0B0D10",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
